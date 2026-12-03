@@ -10,7 +10,7 @@
 
 ---
 
-Tibaaq is an application for documenting and organizing scholarly samāʿ and reading sessions, recording ijāzahs, and tracking reading progress across books.
+Tibaaq helps users document and organize scholarly samāʿ and reading sessions, record ijāzahs, and track reading progress across books.
 
 This repository is dedicated to hosting and publishing the official privacy policy for the Tibaaq app.
 
